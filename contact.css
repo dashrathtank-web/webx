@@ -1,0 +1,7 @@
+.contact-links{display:flex;gap:12px;align-items:center;position:relative;z-index:2;margin-top:20px;flex-wrap:wrap}
+.contact-card .contact-links .button{margin:0;display:inline-flex;align-items:center}
+.contact-links svg,.footer-social svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social-button{display:inline-flex;align-items:center;gap:8px;padding:13px 16px;border:1px solid #ffffff49;border-radius:99px;color:white;text-decoration:none;font-size:13px;transition:.25s}
+.social-button:hover{background:#ffffff18;transform:translateY(-2px)}
+.footer-social{display:flex;align-items:center;gap:5px}
+.footer-social svg{width:14px;height:14px}
